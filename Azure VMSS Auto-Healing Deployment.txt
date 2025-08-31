@@ -1,0 +1,28 @@
+Azure VMSS Auto-Healing Deployment Summary
+
+Engineer: Jagjeet  
+Tools Used: Terraform, Azure CLI, Azure VMSS, Health Extension  
+
+Overview:
+Deployed a resilient auto-healing web tier using Azure VMSS. The infrastructure self-repairs unhealthy instances using health extension monitoring.
+
+Key Steps:
+1. Set Azure subscription:
+   az account set --subscription "5ae5c744-6f20-464c-a7f8-dfdca540b3e4"
+
+2. Configured provider in main.tf:
+   provider "azurerm" {
+     features {}
+     subscription_id = "5ae5c744-6f20-464c-a7f8-dfdca540b3e4"
+   }
+
+3. Ran:
+   terraform init  
+   terraform plan  
+   terraform apply
+
+4. Output:
+   No changes. Your infrastructure matches the configuration.
+
+Reflection:
+This deployment demonstrates my ability to troubleshoot, configure, and validate cloud infrastructure using Terraform and Azure. It aligns with my goal of transitioning into cloud engineering roles internationally.
